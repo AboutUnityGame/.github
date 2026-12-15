@@ -1,112 +1,33 @@
 # Unity 游戏与完整项目
 
-可运行游戏、完整玩法示例和比赛作品。明确依托特定框架的游戏从此链接到框架页。
+先按玩法找项目，再看框架实现。这里也收录原型和教学示例，运行前请检查资源与依赖。
 
-## 按任务查找
+[返回 Unity 总目录](https://github.com/AboutUnity)　·　[框架与配套项目](https://github.com/AboutUnityFramework)　·　[界面与交互](https://github.com/AboutUnityUI)　·　[渲染技术](https://github.com/AboutUnityRendering)
 
-- 角色扮演 · [jynew](https://github.com/AboutUnityGame/jynew)
-- 多人游戏 · [UnityBattleRoyale](https://github.com/AboutUnityGame/UnityBattleRoyale)
+## 玩法与关卡
 
-## 相关目录
+- **角色扮演与冒险**　[jynew](https://github.com/AboutUnityGame/jynew) · [daggerfall-unity](https://github.com/AboutUnityGame/daggerfall-unity) · [cq](https://github.com/AboutUnity/cq) · [RogueDungeon](https://github.com/AboutUnity/RogueDungeon)
+- **策略与自动战斗**　[Arknights](https://github.com/AboutUnityGame/Arknights) · [COCSLG](https://github.com/AboutUnityGame/COCSLG) · [Unity3D](https://github.com/AboutUnity/Unity3D)
+- **动作、射击与潜行**　[UnityBattleRoyale](https://github.com/AboutUnityGame/UnityBattleRoyale) · [SpaceShoot](https://github.com/AboutUnityGame/SpaceShoot) · [SearchArmy](https://github.com/AboutUnity/SearchArmy) · [FPSSample](https://github.com/AboutUnityGame/FPSSample)
+- **平台与沙盒**　[2D_Pixel_Platformer](https://github.com/AboutUnity/2D_Pixel_Platformer) · [GameDevelopment](https://github.com/AboutUnity/GameDevelopment) · [Gamekit3D](https://github.com/AboutUnityGame/Gamekit3D)
+- **竞速、驾驶与体育**　[WireframeShipGame](https://github.com/AboutUnityGame/WireframeShipGame) · [Vtsmageddon](https://github.com/AboutUnity/Vtsmageddon) · [MyFootball](https://github.com/AboutUnityGame/MyFootball)
+- **棋牌、骰子与拼图**　[Unity-ChinesePoker-Mahjong](https://github.com/AboutUnityGame/Unity-ChinesePoker-Mahjong) · [Unity-Baldurs-Gate-Dice-Roller](https://github.com/AboutUnity/Unity-Baldurs-Gate-Dice-Roller) · [totally-dicey-dice-sim](https://github.com/AboutUnityGame/totally-dicey-dice-sim) · [JigsawPuzzle](https://github.com/AboutUnityGame/JigsawPuzzle)
+- **音乐、节奏与输入**　[Just-Shapes-And-Beats](https://github.com/AboutUnity/Just-Shapes-And-Beats) · [RhythmMaster](https://github.com/AboutUnityGame/RhythmMaster) · [OSU_Battle](https://github.com/AboutUnityGame/OSU_Battle)
+- **平衡、对抗、消除与触控**　[Ballance](https://github.com/AboutUnityGame/Ballance) · [PongWars](https://github.com/AboutUnity/PongWars) · [flipon-tiny](https://github.com/AboutUnityGame/flipon-tiny) · [multitouch-collaborative-educational-geography-game](https://github.com/AboutUnity/multitouch-collaborative-educational-geography-game)
 
-- [Unity 开发 · 总目录与通用组件](https://github.com/AboutUnity)
-- [Unity 框架与配套项目](https://github.com/AboutUnityFramework)
-- [Unity 界面与交互](https://github.com/AboutUnityUI)
-- [Unity 渲染技术](https://github.com/AboutUnityRendering)
+## 原型与合集
 
-## 专题索引
+- **比赛作品与个人作品集**　[GameOffJam2022Cliche](https://github.com/AboutUnityGame/GameOffJam2022Cliche) · [YNA-Portfolio-Unity](https://github.com/AboutUnity/YNA-Portfolio-Unity)
+- **玩法练习**　[Infinity-Square-Space](https://github.com/AboutUnity/Infinity-Square-Space) · [UnityWorld](https://github.com/AboutUnity/UnityWorld) · [shinobi](https://github.com/AboutUnityGame/shinobi) · [Unity2D](https://github.com/AboutUnity/Unity2D)
 
-### MVC 架构示例
+## 按框架找项目
 
-- [Unity-ChinesePoker-Mahjong](https://github.com/AboutUnityGame/Unity-ChinesePoker-Mahjong)
+- **FishNet · 第三人称客户端预测**　[FishNet-ThirdPersonPrediction](https://github.com/AboutUnityFramework/FishNet-ThirdPersonPrediction)
+- **DOTS · 方块、游戏与联网赛车**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample)
+- **LeoECS 与 DragonECS · 井字棋与小行星**　[TicToe](https://github.com/AboutUnityFramework/TicToe) · [asteroids](https://github.com/AboutUnityFramework/asteroids)
+- **QFramework 赛车与 Game Framework 塔防**　[CrazyCar](https://github.com/AboutUnityFramework/CrazyCar) · [TowerDefense-GameFramework-Demo](https://github.com/AboutUnityFramework/TowerDefense-GameFramework-Demo)
+- **战斗、解谜与多人示例**　[GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes) · [com.unity.multiplayer.samples.coop](https://github.com/AboutUnityFramework/com.unity.multiplayer.samples.coop)
 
-### behavior-tree
-
-- [MyFootball](https://github.com/AboutUnityGame/MyFootball) · Unity 足球游戏示例，包含行为树与编辑配置。
-
-### dice
-
-- [Unity-Baldurs-Gate-Dice-Roller](https://github.com/AboutUnity/Unity-Baldurs-Gate-Dice-Roller) · 二十面骰投掷与交互演示。
-- [totally-dicey-dice-sim](https://github.com/AboutUnityGame/totally-dicey-dice-sim) · Unity 骰子模拟示例，含场景与渲染纹理。
-
-### game-jam
-
-- [GameOffJam2022Cliche](https://github.com/AboutUnityGame/GameOffJam2022Cliche) · Game Off 2022 参赛工程，含输入、声音与动画配置。
-
-### input
-
-- [OSU_Battle](https://github.com/AboutUnityGame/OSU_Battle) · Unity 游戏交互示例，含转向与输入控制。
-
-### lua
-
-- [COCSLG](https://github.com/AboutUnityGame/COCSLG) · 含坦克、英雄与战斗脚本的 Lua 策略游戏工程。
-
-### platformer
-
-- [2D_Pixel_Platformer](https://github.com/AboutUnity/2D_Pixel_Platformer) · 2D 像素平台游戏示例，含关卡场景与角色动画。
-
-### portfolio
-
-- [YNA-Portfolio-Unity](https://github.com/AboutUnity/YNA-Portfolio-Unity) · Unity 作品集与项目展示。
-
-### puzzle
-
-- [JigsawPuzzle](https://github.com/AboutUnityGame/JigsawPuzzle) · Unity 拼图游戏示例，包含游戏管理逻辑。
-
-### racing-game
-
-- [WireframeShipGame](https://github.com/AboutUnityGame/WireframeShipGame) · Unity 飞船竞速示例，含 AI 竞速与终点判定。
-
-### rhythm-game
-
-- [Just-Shapes-And-Beats](https://github.com/AboutUnity/Just-Shapes-And-Beats) · Unity 音乐关卡示例，包含音符和场景配置。
-- [RhythmMaster](https://github.com/AboutUnityGame/RhythmMaster) · Lua 节奏游戏示例，包含节奏条目与资源配置。
-
-### space-game
-
-- [SpaceShoot](https://github.com/AboutUnityGame/SpaceShoot) · Unity 太空射击示例，含飞船资源与场景。
-
-### stealth
-
-- [SearchArmy](https://github.com/AboutUnity/SearchArmy) · 含 DoneStealth 场景和 AI 搜索检测的玩法示例。
-
-### 完整游戏
-
-- [Arknights](https://github.com/AboutUnityGame/Arknights)
-- [Ballance](https://github.com/AboutUnityGame/Ballance)
-- [PongWars](https://github.com/AboutUnity/PongWars)
-- [RogueDungeon](https://github.com/AboutUnity/RogueDungeon)
-- [Unity3D](https://github.com/AboutUnity/Unity3D)
-- [Vtsmageddon](https://github.com/AboutUnity/Vtsmageddon)
-- [cq](https://github.com/AboutUnity/cq)
-- [daggerfall-unity](https://github.com/AboutUnityGame/daggerfall-unity)
-- [flipon-tiny](https://github.com/AboutUnityGame/flipon-tiny)
-- [multitouch-collaborative-educational-geography-game](https://github.com/AboutUnity/multitouch-collaborative-educational-geography-game)
-
-### 平面游戏
-
-- [GameDevelopment](https://github.com/AboutUnity/GameDevelopment) · Unity 2D 沙盒示例，包含玩家、敌人和子弹逻辑。
-- [Unity2D](https://github.com/AboutUnity/Unity2D) · Unity 2D 游戏合集，含坦克、打砖块与飞行示例。
-
-### 框架项目
-
-- [GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay) · 玩法架构
-- [MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · DOTS
-- [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · DOTS
-- [ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · DOTS
-- [TicToe](https://github.com/AboutUnityFramework/TicToe) · LeoECS
-- [asteroids](https://github.com/AboutUnityFramework/asteroids) · DragonECS
-- [FishNet-ThirdPersonPrediction](https://github.com/Game-Challenge/FishNet-ThirdPersonPrediction) · FishNet
-
-### 玩法原型
-
-- [Infinity-Square-Space](https://github.com/AboutUnity/Infinity-Square-Space) · Unity 游戏原型，按玩法示例收录。
-- [UnityWorld](https://github.com/AboutUnity/UnityWorld) · 多个 Unity 练习项目，局部含 GameFramework 目录。
-- [shinobi](https://github.com/AboutUnityGame/shinobi) · Unity 游戏工程，含预制体注册、姿态与制作人员页面资源。
-
-### 空间示例
-
-- [Gamekit3D](https://github.com/AboutUnityGame/Gamekit3D) · Unity Game Kit 三维游戏工程，包含动画与着色器资源。
-
+---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityGame/repositories)
