@@ -7,7 +7,7 @@
 ## 玩法与关卡
 
 - **角色扮演与冒险**　[jynew](https://github.com/AboutUnityGame/jynew) · [daggerfall-unity](https://github.com/AboutUnityGame/daggerfall-unity) · [cq](https://github.com/AboutUnity/cq) · [RogueDungeon](https://github.com/AboutUnity/RogueDungeon)
-- **策略与自动战斗**　[Arknights](https://github.com/AboutUnityGame/Arknights) · [COCSLG](https://github.com/AboutUnityGame/COCSLG) · [Unity3D](https://github.com/AboutUnity/Unity3D)
+- **策略与自动战斗**　[Arknights](https://github.com/AboutUnityGame/Arknights) · [COCSLG](https://github.com/AboutUnityGame/COCSLG) · [Portfolio_3D_Personal_RPG](https://github.com/AboutUnity/Portfolio_3D_Personal_RPG)
 - **动作、射击与潜行**　[UnityBattleRoyale](https://github.com/AboutUnityGame/UnityBattleRoyale) · [SpaceShoot](https://github.com/AboutUnityGame/SpaceShoot) · [SearchArmy](https://github.com/AboutUnity/SearchArmy) · [FPSSample](https://github.com/AboutUnityGame/FPSSample)
 - **平台与沙盒**　[2D_Pixel_Platformer](https://github.com/AboutUnity/2D_Pixel_Platformer) · [GameDevelopment](https://github.com/AboutUnity/GameDevelopment) · [Gamekit3D](https://github.com/AboutUnityGame/Gamekit3D)
 - **竞速、驾驶与体育**　[WireframeShipGame](https://github.com/AboutUnityGame/WireframeShipGame) · [Vtsmageddon](https://github.com/AboutUnity/Vtsmageddon) · [MyFootball](https://github.com/AboutUnityGame/MyFootball)
@@ -27,6 +27,12 @@
 - **LeoECS 与 DragonECS · 井字棋与小行星**　[TicToe](https://github.com/AboutUnityFramework/TicToe) · [asteroids](https://github.com/AboutUnityFramework/asteroids)
 - **QFramework 赛车与 Game Framework 塔防**　[CrazyCar](https://github.com/AboutUnityFramework/CrazyCar) · [TowerDefense-GameFramework-Demo](https://github.com/AboutUnityFramework/TowerDefense-GameFramework-Demo)
 - **战斗、解谜与多人示例**　[GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes) · [com.unity.multiplayer.samples.coop](https://github.com/AboutUnityFramework/com.unity.multiplayer.samples.coop)
+
+## 同名项目怎么选
+
+- **大富翁**　[Unity 棋盘模拟](https://github.com/AboutUnityGame/monopoly) · [校园主题](https://github.com/AboutUnityGame/Monopoly-Campus) · [移动多人联机](https://github.com/AboutUnityGame/Monopoly-MobileMultiplayer) · [Windows 窗体](https://github.com/AboutUnityGame/Monopoly-WinForms) · [WPF 桌面模拟](https://github.com/AboutUnityGame/Monopoly-WPF)
+- **三消**　[整行移动](https://github.com/AboutUnityGame/SouffleMatch) · [Unity 4.3 旧版关卡](https://github.com/AboutUnityGame/SouffleMatch-Unity4)
+- **益智游戏**　[连线与玩法演示](https://github.com/AboutUnityGame/unity-puzzle-games) · [图片、形状与记忆](https://github.com/AboutUnityGame/Unity-Puzzle-Games-ImageAndShape)
 
 ---
 
